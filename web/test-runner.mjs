@@ -13,7 +13,7 @@ export default {
 			]
 		: [
 				playwrightLauncher({ product: 'chromium' }),
-				playwrightLauncher({ product: 'firefox', concurrency: 1 }),
+				playwrightLauncher({ product: 'firefox' }),
 			],
 	coverageConfig: {
 		reportDir: 'coverage',
