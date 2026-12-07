@@ -1,5 +1,16 @@
 # [2.12.0](https://github.com/Neovici/cfg/compare/v2.11.1...v2.12.0) (2026-05-20)
 
+## 2.15.4
+
+### Patch Changes
+
+- 03dc0b2: fix(web): remove obsolete firefox concurrency 1 workaround
+
+  The firefox launcher no longer forces `concurrency: 1`. It was a temporary
+  fix for firefox 135 unable to run tests in the same file in parallel
+  (modernweb-dev/web#2907), fixed upstream in playwright 1.52. Firefox now
+  follows the global test runner concurrency like chromium does.
+
 ## 2.15.3
 
 ### Patch Changes
